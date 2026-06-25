@@ -1,0 +1,52 @@
+# Geotechnique — Troyes
+
+> Geotechnical engineering services in Troyes, France.
+
+## Services
+- [Amelioration Sols](https://troyes.etudegeotechnique.org/amelioration-sols/)
+- [Ancrages](https://troyes.etudegeotechnique.org/ancrages/)
+- [Cbr Routier](https://troyes.etudegeotechnique.org/cbr-routier/)
+- [Chaussee Rigide](https://troyes.etudegeotechnique.org/chaussee-rigide/)
+- [Chaussee Souple](https://troyes.etudegeotechnique.org/chaussee-souple/)
+- [Colonnes Ballastees](https://troyes.etudegeotechnique.org/colonnes-ballastees/)
+- [Confidentialite](https://troyes.etudegeotechnique.org/confidentialite/)
+- [Densite Cone Sable](https://troyes.etudegeotechnique.org/densite-cone-sable/)
+- [Essai Cpt](https://troyes.etudegeotechnique.org/essai-cpt/)
+- [Essais Proctor](https://troyes.etudegeotechnique.org/essais-proctor/)
+- [Excavations](https://troyes.etudegeotechnique.org/excavations/)
+- [Excavations Profondes](https://troyes.etudegeotechnique.org/excavations-profondes/)
+- [Fondations](https://troyes.etudegeotechnique.org/fondations/)
+- [Geotechnique Routiere](https://troyes.etudegeotechnique.org/geotechnique-routiere/)
+- [Granulometrie](https://troyes.etudegeotechnique.org/granulometrie/)
+- [Injections](https://troyes.etudegeotechnique.org/injections/)
+- [Investigation](https://troyes.etudegeotechnique.org/investigation/)
+- [Isolation Sismique](https://troyes.etudegeotechnique.org/isolation-sismique/)
+- [Labo In Situ](https://troyes.etudegeotechnique.org/labo-in-situ/)
+- [Laboratoire](https://troyes.etudegeotechnique.org/laboratoire/)
+- [Limites Atterberg](https://troyes.etudegeotechnique.org/limites-atterberg/)
+- [Liquefaction](https://troyes.etudegeotechnique.org/liquefaction/)
+- [Masw](https://troyes.etudegeotechnique.org/masw/)
+- [Microzonage Sismique](https://troyes.etudegeotechnique.org/microzonage-sismique/)
+- [Murs Soutenement](https://troyes.etudegeotechnique.org/murs-soutenement/)
+- [Permeabilite In Situ](https://troyes.etudegeotechnique.org/permeabilite-in-situ/)
+- [Pieux](https://troyes.etudegeotechnique.org/pieux/)
+- [Puits Inspection](https://troyes.etudegeotechnique.org/puits-inspection/)
+- [Radiers](https://troyes.etudegeotechnique.org/radiers/)
+- [Refraction Sismique](https://troyes.etudegeotechnique.org/refraction-sismique/)
+- [Resistivite](https://troyes.etudegeotechnique.org/resistivite/)
+- [Semelles](https://troyes.etudegeotechnique.org/semelles/)
+- [Sismique](https://troyes.etudegeotechnique.org/sismique/)
+- [Sondages Spt](https://troyes.etudegeotechnique.org/sondages-spt/)
+- [Stabilite Talus](https://troyes.etudegeotechnique.org/stabilite-talus/)
+- [Surveillance Excavations](https://troyes.etudegeotechnique.org/surveillance-excavations/)
+- [Talus](https://troyes.etudegeotechnique.org/talus/)
+- [Triaxial](https://troyes.etudegeotechnique.org/triaxial/)
+- [Tunnels Sol Mou](https://troyes.etudegeotechnique.org/tunnels-sol-mou/)
+- [Vibrocompactage](https://troyes.etudegeotechnique.org/vibrocompactage/)
+
+## Contact
+- Website: https://troyes.etudegeotechnique.org/
+
+## About
+This site provides geotechnical engineering services in Troyes, France.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
